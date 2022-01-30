@@ -1,4 +1,4 @@
-Welcome to the GENERALs-soen341project2022 wiki!
+## MEETING MINUTES
 
 **Sprint 1**
 
