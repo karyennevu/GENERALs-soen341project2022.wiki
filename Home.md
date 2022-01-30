@@ -2,7 +2,8 @@ Welcome to the GENERALs-soen341project2022 wiki!
 
 **Sprint 1**
 
-Date and time: Friday, January 21st, 13:30
+_Date and time: Friday, January 21st, 13:30_
+
 Present: Nelly Bozorgzad, Amir Cherif, Beshoi Emad Adly Khair, Maxx Freund, Craig Kogan, Karyenne Vuong
 Absent: Ayman Chaoui
 Location: Online, Discord call
