@@ -25,6 +25,8 @@ Issues on GitHub with be listed as user stories.
 
 Reminder of task: need to make story points for tasks.
 
+Karyenne and Beshoi will create issues for the user stories on the 2 features.
+
 **Sprint 1**
 
 _Date and time: Friday, January 21st, 13:30_
