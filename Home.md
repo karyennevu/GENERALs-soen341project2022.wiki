@@ -18,8 +18,11 @@ Must make pull request for all code, discussion regarding code review.
 Karyenne will accept pull requests for the GitHub.
 
 All team members will submit some code (pull request on GitHub).
+
 Discussed how to design website, Ayman explained website functionalities  to the team.
+
 Issues on GitHub with be listed as user stories.
+
 Reminder of task: need to make story points for tasks.
 
 **Sprint 1**
@@ -33,9 +36,13 @@ Location: Online, Discord call
 Goal: Assigning roles to all members of the team. 
 
 Discussed the knowledge base and experience of all members. 
+
 Deciding which language to use for the project: XML, HTML, CSS, Bootstrap, Javascript.
+
 Craig, Maxx, Karyenne, Beshoi will each do 1 user backstory.
+
 Nelly will do minutes.
+
 Karyenne will do the cover page. 
 
 
