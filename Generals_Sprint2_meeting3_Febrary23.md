@@ -1,4 +1,8 @@
+Date and time: February 23rd 2022, 4:30PM
+
 Present: everyone
+
+Goal: setting up the website, dividing the tasks.
 
 adding a shop page to the website and a managing profile page.
 
