@@ -11,7 +11,6 @@ Goal: Deciding which core features to implement for the website.
 
 Discussed possible website layouts. Decided the website should have browsing for items, managing profile (aisle and profile).
 
-
 Team looked at sample websites to get ideas for our own.
 Must make pull request for all code, discussion regarding code review.
 Karyenne will accept pull requests for the GitHub.
