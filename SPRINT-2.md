@@ -30,7 +30,7 @@ ________________________________________________________________________________
 
 Generals_Sprint2_meeting3_Febrary23
 
-Date and time: February 23rd 2022, 4:30PM
+_Date and time: February 23rd 2022, 4:30PM_
 
 Present: everyone
 
