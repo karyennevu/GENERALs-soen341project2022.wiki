@@ -28,6 +28,8 @@ Karyenne and Beshoi will create issues for the user stories on the 2 features.
 
 _____________________________________________________________________________________________
 
+Generals_Sprint2_meeting3_Febrary23
+
 Date and time: February 23rd 2022, 4:30PM
 
 Present: everyone
