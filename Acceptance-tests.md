@@ -185,3 +185,156 @@ The image displayed match the new one
 The image displayed did not change
 
 -------------------------------------------------------------------------------
+
+Acceptance Test for "Automatic Confirmation Email Sent" #47
+
+Scenario: Admin wants an automatic confirmation email to be sent to the customer and the seller after each purchase. (Success Case)
+
+"Given that I am an admin of the website
+And I want an automatic confirmation email to be sent to the customer and the seller after each purchase
+When the customer adds a product to his cart
+And fill all the information needed for shipping
+And the payment is completed successfully
+Then both the customer and the seller should receive a confirmation email."
+
+
+Scenario: Admin wants an automatic confirmation email to be sent to the customer and the seller after each purchase. (Failure Case)
+
+"Given that I am an admin of the website
+And I want an automatic confirmation email to be sent to the customer and the seller after each purchase
+When the customer adds a product to his cart
+And fill all the information needed for shipping
+And the payment is NOT completed successfully
+Then the customer should receive an error message telling him to make the payment again."
+
+-------------------------------------------------------------------------------
+
+Acceptance Test for "Change user information as customer" #7
+
+Scenario: Change Username/Email/Password as a customer. (Success Case)
+
+“Given that I am a customer of the website
+And I want to change my Username/Email/Password,
+When I open "Account details" page,
+And I replace my display name with a new one,
+And I replace my email address with a new one,
+And I type in my current password, a new password and I confirm my new password,
+Then the system would display a message saying that my changes have been saved successfully."
+
+
+Scenario: Change Email as a customer. (Failure Case #1)
+
+“Given that I am a customer of the website
+And I want to change my Username/Email/Password,
+When I open "Account details" page,
+And I replace my display name with a new one,
+And I replace my email address with a new one,
+And the new email is already associated with another account,
+Then the system would display a message saying that my changes cannot be made, because the new email is already used."
+
+-------------------------------------------------------------------------------
+
+Acceptance Test for "Determining Product Quantity" #31
+
+Scenario: Customer determines the quantity of the product to be purchased. (Success Case)
+
+"Given that I am a customer of the website
+And I want to determine the quantity of a product to be purchased
+When I open the product page
+And I press on "-" button
+Then I should see the product's quantity decreased by one 
+Or I press on "+" button
+Then I should see the product's quantity increased by one."
+
+
+Scenario: Customer determines the quantity of the product to be purchased. (Failure Case)
+
+"Given that I am a customer of the website
+And I want to determine the quantity of a product to be purchased
+When I open the product page
+And I press on "-" button
+And The current quantity is 1
+Then I should see the product's quantity at 1 not decreasing any more". 
+
+-------------------------------------------------------------------------------
+
+Acceptance Test for "Finding customer's email address" #27
+
+Scenario: Finding customer's email address. (Success Case)
+
+“Given that I am a seller of the website,
+And I want to find a customer's email address,
+When I open the "Orders" page,
+And I click on the "Order details" of a specific order,
+And I look at the customer's information,
+Then I should be able to find the customer's email to contact them."
+
+
+
+
+Scenario: Finding customer's email address. (Failure Case)
+
+“Given that I am a seller of the website,
+And I want to find a customer's email address,
+When I open the "Orders" page,
+And I search for a specific order using the order confirmation number,
+And I enter the wrong confirmation number,
+Then the page would display that there was no order with that confirmation number found."
+
+-------------------------------------------------------------------------------
+
+Acceptance Test for "Letting Customers use Valid Coupons" #42
+
+Seller wants the customer to be able to add valid coupons (Success Case)
+
+“Given that I am a seller using the website
+And I want the valid coupons used by the customer to be applied
+When the customer opens his cart
+And he enters a valid coupon
+And he presses on "Apply Coupon"
+Then he should see a discount applied on his cart"
+
+
+
+Seller wants the customer to be able to add valid coupons (Failure Case)
+
+“Given that I am a seller using the website
+And I want the valid coupons used by the customer to be applied
+When the customer opens his cart
+And he enters a non-valid coupon
+And he presses on "Apply Coupon"
+Then he should see a message saying "Coupon does not exist"."
+
+-------------------------------------------------------------------------------
+
+Acceptance Tests for "Ban ads"#43
+
+As a customer, I want to be able to ban a displayed ad.
+
+When ad is displayed
+right click on the ad
+select ban ad
+select reason from the drop down menu
+
+- Success Case:
+The banned add will never be displayed again 
+
+- Failure Case:
+The banned add will be displayed again.
+
+-------------------------------------------------------------------------------
+
+Acceptance Tests for "Customer directed to product"#41
+
+Scenario: Customer directed to product. 
+
+"Given that I am a customer on the website
+As a customer, I want to be directed to the product page when I click on the ad.
+
+- Success Case:
+When I click on the ad, I'll be directed to the product page.
+
+- Failure Case:
+When I click on the ad, noting happen or get directed to the wrong product.
+
+-------------------------------------------------------------------------------
