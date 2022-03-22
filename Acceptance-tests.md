@@ -166,3 +166,22 @@ When I click on the ad, I'll be directed to the product page.
 When I click on the ad, noting happen or get directed to the wrong product.
 
 -------------------------------------------------------------------------------
+
+Acceptance Tests for "Seller edit ads"#40
+
+Scenario: Seller edit ad. 
+
+"Given that I am a seller on the website
+I want to be able to edit the image for the ad.
+When I open the section to post an ad
+Select edit existing ads
+Using the upload button to upload new image
+Select preview.
+
+- Success Case:
+The image displayed match the new one
+
+- Failure Case:
+The image displayed did not change
+
+-------------------------------------------------------------------------------
