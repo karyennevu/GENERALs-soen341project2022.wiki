@@ -11,7 +11,7 @@ Then I should be able to replace my current shipping address to my new home addr
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Search Bar Feature" fixes #9
+Acceptance Test for "Search Bar Feature" fixes [#9](https://github.com/karyennevu/GENERALs-soen341project2022/issues/9)
 
 Scenario: Customer searches for a product using the search bar
 
@@ -38,7 +38,7 @@ Then I should see the product on my wish list"
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Change Password as Admin" #28
+Acceptance Test for "Change Password as Admin" [#28](https://github.com/karyennevu/GENERALs-soen341project2022/issues/28)
 
 Scenario: Change Password as Admin. (Success Case)
 
@@ -74,7 +74,7 @@ Then the system would display a message saying that my password has already been
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Change Ship From Address" #30
+Acceptance Test for "Change Ship From Address" [#30](https://github.com/karyennevu/GENERALs-soen341project2022/issues/30)
 
 Scenario: Seller edits their ship from/warehouse address. (Success Case)
 
@@ -98,7 +98,7 @@ Then the system should give me a warning message telling me that I can't leave t
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Remove Products From The Cart" #32
+Acceptance Test for "Remove Products From The Cart" [#32](https://github.com/karyennevu/GENERALs-soen341project2022/issues/32)
 
 Scenario: Customer removes individual products from his cart directly. (Success Case)
 
@@ -123,7 +123,7 @@ Then I should see the deleed item again in my cart.
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Remove User" #29
+Acceptance Test for "Remove User" [#29](https://github.com/karyennevu/GENERALs-soen341project2022/issues/29)
 
 Scenario: Admin deletes user account. (Success Case)
 
@@ -148,7 +148,7 @@ Then the system will not delete the user account and the user account will remai
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Seller post ads" #39
+Acceptance Tests for "Seller post ads" [#39](https://github.com/karyennevu/GENERALs-soen341project2022/issues/39)
 
 Scenario: Seller post ad. 
 
@@ -167,7 +167,7 @@ When I click on the ad, noting happen or get directed to the wrong product.
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Seller edit ads"#40
+Acceptance Tests for "Seller edit ads" [#40](https://github.com/karyennevu/GENERALs-soen341project2022/issues/40)
 
 Scenario: Seller edit ad. 
 
@@ -186,7 +186,7 @@ The image displayed did not change
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Automatic Confirmation Email Sent" #47
+Acceptance Test for "Automatic Confirmation Email Sent" [#47](https://github.com/karyennevu/GENERALs-soen341project2022/issues/47)
 
 Scenario: Admin wants an automatic confirmation email to be sent to the customer and the seller after each purchase. (Success Case)
 
@@ -209,7 +209,7 @@ Then the customer should receive an error message telling him to make the paymen
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Change user information as customer" #7
+Acceptance Test for "Change user information as customer" [#7](https://github.com/karyennevu/GENERALs-soen341project2022/issues/7)
 
 Scenario: Change Username/Email/Password as a customer. (Success Case)
 
@@ -234,7 +234,7 @@ Then the system would display a message saying that my changes cannot be made, b
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Determining Product Quantity" #31
+Acceptance Test for "Determining Product Quantity" [#31](https://github.com/karyennevu/GENERALs-soen341project2022/issues/31)
 
 Scenario: Customer determines the quantity of the product to be purchased. (Success Case)
 
@@ -258,7 +258,7 @@ Then I should see the product's quantity at 1 not decreasing any more".
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Finding customer's email address" #27
+Acceptance Test for "Finding customer's email address" [#27](https://github.com/karyennevu/GENERALs-soen341project2022/issues/27)
 
 Scenario: Finding customer's email address. (Success Case)
 
@@ -283,7 +283,7 @@ Then the page would display that there was no order with that confirmation numbe
 
 -------------------------------------------------------------------------------
 
-Acceptance Test for "Letting Customers use Valid Coupons" #42
+Acceptance Test for "Letting Customers use Valid Coupons" [#42](https://github.com/karyennevu/GENERALs-soen341project2022/issues/42)
 
 Seller wants the customer to be able to add valid coupons (Success Case)
 
@@ -307,7 +307,7 @@ Then he should see a message saying "Coupon does not exist"."
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Ban ads"#43
+Acceptance Tests for "Ban ads" [#43](https://github.com/karyennevu/GENERALs-soen341project2022/issues/43)
 
 As a customer, I want to be able to ban a displayed ad.
 
@@ -324,7 +324,7 @@ The banned add will be displayed again.
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Customer directed to product"#41
+Acceptance Tests for "Customer directed to product" [#41](https://github.com/karyennevu/GENERALs-soen341project2022/issues/41)
 
 Scenario: Customer directed to product. 
 
