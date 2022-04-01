@@ -1,7 +1,7 @@
 ### Cover Page           
-    Website: ???
+    Website: E-COMMERCE APPLICATION
     Course: SOEN341 Section S
-    Group: ???? 
+    Group: GENERALs
     Members:
      Nelly Bozorgzad
      Ayman Chaoui
