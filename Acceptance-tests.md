@@ -1,4 +1,4 @@
-Acceptance Test for "Change Home Address" #5
+Acceptance Test for "Change Home Address" [#5](https://github.com/karyennevu/GENERALs-soen341project2022/issues/5)
 
 Scenario: Customer edits their home address.
 
