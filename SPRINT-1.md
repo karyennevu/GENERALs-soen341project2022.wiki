@@ -1,3 +1,18 @@
+                
+Website: ???
+Course: SOEN341 Section S
+Group: ???? 
+Members:
+ Nelly Bozorgzad
+ Ayman Chaoui
+ Amir Cherif   
+ Maxx Freund
+ Beshoi Emad
+ Adly Khair      
+ Craig Kogan       
+ Karyenne Vuong
+     
+
 Generals_Sprint1_meeting1_January21
 
 Date and time: Friday, January 21st, 13:30
