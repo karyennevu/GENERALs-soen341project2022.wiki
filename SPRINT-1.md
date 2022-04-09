@@ -1,6 +1,7 @@
 ### Cover Page           
     Website: E-COMMERCE APPLICATION
-    Course: SOEN341 Section S
+    Course: SOEN341 Section SB
+    Professor: Dr. Joumana Dargham
     Group: GENERALs
     Members:
      Nelly Bozorgzad
