@@ -41,7 +41,7 @@
     And I go to my wish list
     Then I should see the product on my wish list"
 
-Generals_Sprint2_meeting2_Febrary16
+### Generals_Sprint2_meeting2_Febrary16
 
 _Date and time: Wednesday, February 16th, 2022, 12:30_
 
