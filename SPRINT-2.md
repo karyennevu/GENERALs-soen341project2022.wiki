@@ -9,7 +9,7 @@
     And I change my current home address to my new one,
     Then I should see a message displayed saying that the changes were made successfully."
 
-### ACCE
+### Acceptance Test for "Search Bar Feature" fixes #9
 
     Scenario: Customer searches for a product using the search bar
     “Given that I am a customer of the website
