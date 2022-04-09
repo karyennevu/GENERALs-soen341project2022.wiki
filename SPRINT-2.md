@@ -41,6 +41,7 @@
     And I go to my wish list
     Then I should see the product on my wish list"
 
+_____________________________________________________________________________________________
 ### Generals_Sprint2_meeting2_Febrary16
 
 _Date and time: Wednesday, February 16th, 2022, 12:30_
@@ -70,7 +71,7 @@ Karyenne and Beshoi will create issues for the user stories on the 2 features.
 
 _____________________________________________________________________________________________
 
-Generals_Sprint2_meeting3_Febrary23
+### Generals_Sprint2_meeting3_Febrary23
 
 _Date and time: February 23rd 2022, 4:30PM_
 
