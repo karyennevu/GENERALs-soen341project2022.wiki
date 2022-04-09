@@ -1,4 +1,4 @@
-### ACCEPTANCE
+### ACCEPTANCE TEST
     Scenario: Customer edits their home address. (Success case)
 
     “Given that I am a customer of the website
