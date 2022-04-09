@@ -32,6 +32,15 @@
     And I enter the wrong postal code format,
     Then I should receive an error message saying that the postal code was not entered correctly and that I should re-enter it."
 
+### Acceptance Test for "Wish List User Story"
+    Scenario: Customer adds a product to the Wish list.
+    “Given that I am a customer of the website
+    And I want to add a product to my Wish list
+    When I open the product page
+    And I press on "Add to wish list" button
+    And I go to my wish list
+    Then I should see the product on my wish list"
+
 Generals_Sprint2_meeting2_Febrary16
 
 _Date and time: Wednesday, February 16th, 2022, 12:30_
