@@ -6,9 +6,9 @@
     Members:
      Nelly Bozorgzad
      Ayman Chaoui
-     Amir Cherif   
+     Amir Cherif 
+     Beshoi Emad  
      Maxx Freund
-     Beshoi Emad
      Adly Khair      
      Craig Kogan       
      Karyenne Vuong
