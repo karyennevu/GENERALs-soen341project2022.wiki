@@ -54,6 +54,8 @@ ________________________________________________________________________________
 
     - There have been changes to the technologies we decided to use to implement our website:
 
+_____________________________________________________________________________________________
+
 ### Generals_Sprint2_meeting2_Febrary16
 
 _Date and time: Wednesday, February 16th, 2022, 12:30_
