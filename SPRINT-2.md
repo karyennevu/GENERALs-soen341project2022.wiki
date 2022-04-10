@@ -42,6 +42,18 @@
     Then I should see the product on my wish list"
 
 _____________________________________________________________________________________________
+
+### Sprint 1 to Sprint 2 Progress
+
+    - We've imporved the format of our user stories to be listed as issues rather than a simple text file.
+    - The user stories also are shorter in length and are achieveable goals for the current sprint.
+
+    - The task breakdown is now based on the user stories rather than only our contributions to the GitHub.
+
+    - Functioning core features of the website are implemented
+
+    - There have been changes to the technologies we decided to use to implement our website:
+
 ### Generals_Sprint2_meeting2_Febrary16
 
 _Date and time: Wednesday, February 16th, 2022, 12:30_
