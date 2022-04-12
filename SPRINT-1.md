@@ -51,10 +51,10 @@
     Ayman Chaoui
     1. Write User Story #3. 
      
-_____________________________________________________________________________
+_____________________________________________________________________________________________
 
     
-Generals_Sprint1_meeting1_January21
+### Generals_Sprint1_meeting1_January21
 
 Date and time: Friday, January 21st, 13:30
 
