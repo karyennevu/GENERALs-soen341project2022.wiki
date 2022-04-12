@@ -56,7 +56,7 @@ ________________________________________________________________________________
 
 _____________________________________________________________________________________________
 
-### Generals_Sprint2_meeting2_Febrary16
+### Meting 2
 
 _Date and time: Wednesday, February 16th, 2022, 12:30_
 
@@ -85,7 +85,7 @@ Karyenne and Beshoi will create issues for the user stories on the 2 features.
 
 _____________________________________________________________________________________________
 
-### Generals_Sprint2_meeting3_Febrary23
+### Meeting 3
 
 _Date and time: February 23rd 2022, 4:30PM_
 
