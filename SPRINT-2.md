@@ -115,3 +115,12 @@ acceptance test suites for user stories: not sure how to link the acceptance tes
 
 Under technology, decided to remove facebook login and add hostPapa and Wordpress.
 
+_____________________________________________________________________________________________
+
+
+Michael Roubeiz
+| No. | Acceptance Requirements | Results | Pass/Fail | Tester |
+| --------------- | --------------- | --------------- | --------------- | --------------- | 
+| 1 |  Say a user was looking for to purchase a phone and they are on the phone category page. |  | | 
+| 2 | When they click on the phone they would like to get info on, a window (modal) will pop-up with more info. If the window does not pop-up then the item has not been properly linked. | | | 
+| 3 | The window will display the *info* of the item in more detail and the user will be able to make a decision on that item. | | |
