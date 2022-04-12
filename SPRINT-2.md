@@ -118,9 +118,10 @@ Under technology, decided to remove facebook login and add hostPapa and Wordpres
 _____________________________________________________________________________________________
 
 
-Michael Roubeiz
-| No. | Acceptance Requirements | Results | Pass/Fail | Tester |
-| --------------- | --------------- | --------------- | --------------- | --------------- | 
-| 1 |  Say a user was looking for to purchase a phone and they are on the phone category page. |  | | 
-| 2 | When they click on the phone they would like to get info on, a window (modal) will pop-up with more info. If the window does not pop-up then the item has not been properly linked. | | | 
-| 3 | The window will display the *info* of the item in more detail and the user will be able to make a decision on that item. | | |
+| User stories | Story points | 
+| --------------- | --------------- | 
+| As a customer, I want to be able to change my home address, because I recently moved to a new house. | 3 |
+| As a customer, I want to be able to find groupings of items easily, because I don't want to search the entire catalogue of items on the website for one thing. | 9 |
+| As a customer, I want to be able to change my username, email and password, because I'm concerned about my previous information being compromised. | 2 |
+| As a customer, I want to be able to find items that fit my budget.  | 6 |
+| As a customer, I want to have a Wish list that have all my favorite items, because I want it to be easy to locate them later when it is the appropriate time to buy them. | 12 |
