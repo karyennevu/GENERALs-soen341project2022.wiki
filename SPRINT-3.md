@@ -1,4 +1,4 @@
-Generals, Sprint 3, meeting 3
+### Generals, Sprint 3, meeting 3
 
 Date and time: Thursday, March 17th, 2022, 9:00PM
 
@@ -18,7 +18,7 @@ Goal: Starting sprint 3
 
 _______________________________________________________________________________________________
 
-Sprint 3, meeting 4
+### Sprint 3, meeting 4
 
 Date and time: Friday, March 18th, 2022, 8:00PM
 
@@ -43,7 +43,7 @@ Goal: Continuation of previous meeting
 
 _______________________________________________________________________________________________
 
-Sprint 3, meeting 5
+### Sprint 3, meeting 5
 
 Date and time: Sunday, March 20th, 2022, 10:30PM
 
