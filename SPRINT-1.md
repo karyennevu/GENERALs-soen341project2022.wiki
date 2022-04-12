@@ -54,7 +54,7 @@
 _____________________________________________________________________________________________
 
     
-### Generals_Sprint1_meeting1_January21
+### Generals, Sprint 1, meeting 1
 
 Date and time: Friday, January 21st, 13:30
 
