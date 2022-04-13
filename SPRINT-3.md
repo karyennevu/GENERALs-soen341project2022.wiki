@@ -90,10 +90,20 @@ ________________________________________________________________________________
 
 | User stories | Story points | 
 | --------------- | --------------- | 
-| As a customer, I want to be able to create and manage my account because I want to save or change my information for future logins | 3 |
-| As a seller, I want to post advertisements for my products so that customers can see and buy my products.  | 9 |
-| As a seller, I want to add and manage my items for sale so that customers can see my products | 2 |
-| As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item  | 6 |
-| As a user, I want to see the price of the item once I select it | 12 |
-| As a customer, I want to able to browse Items so that I can look for items that interest me |  |
-| As an Admin, I want to manage users' and sellers' profile so that I can monitor all accounts and products |  |
+| As a seller, I want to be able to edit past posted ads. | 3 |
+| As a customer, I want to be directed to the product page when I click on the ad. user story  | 9 |
+| As a customer, I want to be able to ban a displayed ad. | 2 |
+| As a seller, I want to be able to change the address from which I ship out my customers' packages, because I moved to a new warehouse. | 6 |
+| As an admin, I want to be able to change my password every now and then, because I want to make sure that the website security will not be compromised. | 12 |
+| As a seller, I want to be able to find my customer's email address, because I want to be able to contact them to discuss something about their order. |  |
+| As a Customer, I want to remove individual products from my cart directly, because I don't want to cancel the whole order just to remove one item from my cart. |  |
+| As a Seller, I want the customer to be able to add coupons on some of my products, because I want to encourage them to buy specific products. | |
+| As an admin, I want an automatic email to be sent to the customer and the seller after each purchase, because I want this email as a confirmation of the purchase success. | |
+| As an admin, I want to be able to track the ads banned by the customers. | |
+| As an admin, I want to block ads reported as inappropriate when banned by customers.  | |
+| As a seller, I want to be able to add "Promo Code" to give discounts on selected products.  | |
+| As customer, I want to be able to apply a "Promo Code" to get a discount on my purchase. | |
+| As an admin, I want to be able to remove users, because the user requested to close/delete their account. | |
+| As a seller, I want to be able to post ads about products available on the e-commerce. | |
+| As a Customer, I want to determine the quantity of the product that I will purchase, because I want all of them to be shipped in one order.  | |
+
