@@ -12,3 +12,28 @@
      Adly Khair      
      Craig Kogan       
      Karyenne Vuong
+
+_______________________________________________________________________________________________
+
+### Sprint 4, meeting 6
+
+Date and time: Friday, April 10th, 2022, 2:00PM
+
+Present: Nelly Bozorgzad, Beshoi Emad Adly Khair, Maxx Freund, Craig Kogan, Karyenne Vuong, Ayman Chaoui (online), Amir Cherif
+
+Goal: Creating PowerPoint presentation
+
+- Split the work amongst members
+- Figured out architectural diagram
+- Maxx will create diagram
+- Used GoodNotes app to create the diagram
+- Karyenne and Craig discussed PowerPoint details
+- Team spent time discussing aesthetics of the slides
+- Project purposes, what will it include
+- Architecture is client-server
+- WordPress was used for code
+- Tools used for automated testing: TestProject
+- Requirement of additional features for the website
+- Adding slides: Wishlist, lessons learned and conclusion
+
+
