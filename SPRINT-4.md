@@ -93,5 +93,6 @@ ________________________________________________________________________________
 | As a user, seller, and admin, I want to see if a product is out of stock. | 11 |
 |  As a user, I want to be able to zoom in on pictures, so I can see their quality better. | 17 |
 
+Total points for Sprint 4: 78
 
 
