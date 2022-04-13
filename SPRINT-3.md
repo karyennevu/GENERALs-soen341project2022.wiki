@@ -90,20 +90,19 @@ ________________________________________________________________________________
 
 | User stories | Story points | 
 | --------------- | --------------- | 
-| As a seller, I want to be able to edit past posted ads. | 3 |
-| As a customer, I want to be directed to the product page when I click on the ad. user story  | 9 |
+| As a seller, I want to be able to edit past posted ads. | 5 |
 | As a customer, I want to be able to ban a displayed ad. | 2 |
-| As a seller, I want to be able to change the address from which I ship out my customers' packages, because I moved to a new warehouse. | 6 |
-| As an admin, I want to be able to change my password every now and then, because I want to make sure that the website security will not be compromised. | 12 |
-| As a seller, I want to be able to find my customer's email address, because I want to be able to contact them to discuss something about their order. |  |
-| As a Customer, I want to remove individual products from my cart directly, because I don't want to cancel the whole order just to remove one item from my cart. |  |
-| As a Seller, I want the customer to be able to add coupons on some of my products, because I want to encourage them to buy specific products. | |
-| As an admin, I want an automatic email to be sent to the customer and the seller after each purchase, because I want this email as a confirmation of the purchase success. | |
-| As an admin, I want to be able to track the ads banned by the customers. | |
-| As an admin, I want to block ads reported as inappropriate when banned by customers.  | |
-| As a seller, I want to be able to add "Promo Code" to give discounts on selected products.  | |
-| As customer, I want to be able to apply a "Promo Code" to get a discount on my purchase. | |
-| As an admin, I want to be able to remove users, because the user requested to close/delete their account. | |
-| As a seller, I want to be able to post ads about products available on the e-commerce. | |
-| As a Customer, I want to determine the quantity of the product that I will purchase, because I want all of them to be shipped in one order.  | |
+| As a seller, I want to be able to change the address from which I ship out my customers' packages, because I moved to a new warehouse. | 1 |
+| As an admin, I want to be able to change my password every now and then, because I want to make sure that the website security will not be compromised. | 5 |
+| As a seller, I want to be able to find my customer's email address, because I want to be able to contact them to discuss something about their order. | 1 |
+| As a Customer, I want to remove individual products from my cart directly, because I don't want to cancel the whole order just to remove one item from my cart. | 5 |
+| As a Seller, I want the customer to be able to add coupons on some of my products, because I want to encourage them to buy specific products. | 3 |
+| As an admin, I want an automatic email to be sent to the customer and the seller after each purchase, because I want this email as a confirmation of the purchase success. | 2 |
+| As an admin, I want to be able to track the ads banned by the customers. | 7 |
+| As an admin, I want to block ads reported as inappropriate when banned by customers.  | 5 |
+| As a seller, I want to be able to add "Promo Code" to give discounts on selected products.  | 3 |
+| As customer, I want to be able to apply a "Promo Code" to get a discount on my purchase. | 3 |
+| As an admin, I want to be able to remove users, because the user requested to close/delete their account. | 3 |
+| As a seller, I want to be able to post ads about products available on the e-commerce. | 11 |
+| As a Customer, I want to determine the quantity of the product that I will purchase, because I want all of them to be shipped in one order.  | 7 |
 
