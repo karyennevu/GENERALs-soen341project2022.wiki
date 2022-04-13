@@ -72,6 +72,6 @@ Nelly will do minutes.
 
 Karyenne will do the cover page.
 
-| User stories | Story points | 
-| --------------- | --------------- | 
-| Researchers' User type will be for those who will be responsible about analyzing the statistics for the purchasing which helps sellers to figure the preferred products. | 5 |
+| # | User stories | Story points | 
+| ----- | --------------- | --------------- | 
+| 4 | Researchers' User type will be for those who will be responsible about analyzing the statistics for the purchasing which helps sellers to figure the preferred products. | 5 |
