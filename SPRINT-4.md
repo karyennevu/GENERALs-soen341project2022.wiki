@@ -17,6 +17,26 @@ ________________________________________________________________________________
 
 ### Sprint 4, meeting 6
 
+Date and time: Friday, April 8th, 2022, 12:00PM
+
+Present: Nelly Bozorgzad, Beshoi Emad Adly Khair, Maxx Freund, Craig Kogan, Karyenne Vuong, Ayman Chaoui, Amir Cherif
+
+Goal: Figuring out testing
+
+- Researching what tests we can use
+- maybe PHPUnit?
+- Trying to use PHPUnit
+- Maxx found ProjectTesting
+- Team agrees to use ProjectTesting
+- Discussed closing core features
+- Craig, Nelly, Maxx and Karyenne will close some features
+- Karyenne mentioned the PowerPoint, brief discussion about it
+- Decided to work on PowerPoint next meeting
+
+_______________________________________________________________________________________________
+
+### Sprint 4, meeting 7
+
 Date and time: Friday, April 10th, 2022, 2:00PM
 
 Present: Nelly Bozorgzad, Beshoi Emad Adly Khair, Maxx Freund, Craig Kogan, Karyenne Vuong, Ayman Chaoui (online), Amir Cherif
