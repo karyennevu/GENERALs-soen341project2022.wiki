@@ -108,5 +108,5 @@ ________________________________________________________________________________
 | As a seller, I want the cost of the product before and after the shipping fees to be showed, because I want to show the customer exactly the details of the purchase. | 8 |
 | As an admin, I want to access the Wishlist of each user, because I want to show related products to each customer's interests. | 21 |
 
-
+Total points for Spring 3: 96
 
