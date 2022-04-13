@@ -78,4 +78,17 @@ Slide 7: summary/conclusion - Nelly
 - Maxx suggested changing PowerPoint background
 - Adding marble picture to PowerPoint 
 
+_____________________________________________________________________________________________
+
+
+| User stories | Story points | 
+| --------------- | --------------- | 
+| As an Admin, I want to see the status of an item modified by seller update in less than 5 seconds in my master product list. | |
+| 
+As a customer, I want to be notified about change of the status of an item selected in my cart at the transaction. | |
+| As a seller, I want the status of an item selected in a customer’s cart to be updated at transaction when I remove or modify that item in my inventory.  | |
+| As an Admin, I want to be able to update my profile so that I can adjust my account privileges. | |
+| As a customer, I want to be able to update my profile so that I can adjust it to my consumption needs. | |
+| As a seller, I want to be able to update my profile so that I can adjust it to my business.  | |
+
 
