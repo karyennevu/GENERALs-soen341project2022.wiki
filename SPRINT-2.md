@@ -133,14 +133,12 @@ Under technology, decided to remove facebook login and add hostPapa and Wordpres
 _____________________________________________________________________________________________
 
 
-|| User stories | Story points | 
-| ----- | --------------- | --------------- | 
-| | As a customer, I want to be able to change my home address, because I recently moved to a new house. | 3 |
-| | As a customer, I want to be able to find groupings of items easily, because I don't want to search the entire catalogue of items on the website for one thing. | 8 |
-| | As a customer, I want to be able to change my username, email and password, because I'm concerned about my previous information being compromised. | 2 |
-| | As a customer, I want to be able to find items that fit my budget.  | 8 |
-| | As a customer, I want to have a Wish list that have all my favorite items, because I want it to be easy to locate them later when it is the appropriate time to buy them. | 13 |
-| | As a customer, I want to be able to change my home address, because I recently moved to a new house. | 5 |
-| | As a customer, I want to be able to change my username, email and password, because I'm concerned about my previous information being compromised. | 3 |
+| # | User stories | Story points | 
+| ------- | --------------- | --------------- | 
+| 5 | As a customer, I want to be able to change my home address, because I recently moved to a new house. | 3 |
+| 6 | As a customer, I want to be able to find groupings of items easily, because I don't want to search the entire catalogue of items on the website for one thing. | 8 |
+| 7 | As a customer, I want to be able to change my username, email and password, because I'm concerned about my previous information being compromised. | 2 |
+| 12 | As a customer, I want to have a Wish list that have all my favorite items, because I want it to be easy to locate them later when it is the appropriate time to buy them. | 13 |
+| 7 | As a customer, I want to be able to change my username, email and password, because I'm concerned about my previous information being compromised. | 3 |
 
-Total story points for Sprint 2: 42
+Total story points for Sprint 2: 29
