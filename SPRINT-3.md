@@ -98,11 +98,15 @@ ________________________________________________________________________________
 | As a Customer, I want to remove individual products from my cart directly, because I don't want to cancel the whole order just to remove one item from my cart. | 5 |
 | As a Seller, I want the customer to be able to add coupons on some of my products, because I want to encourage them to buy specific products. | 3 |
 | As an admin, I want an automatic email to be sent to the customer and the seller after each purchase, because I want this email as a confirmation of the purchase success. | 2 |
-| As an admin, I want to be able to track the ads banned by the customers. | 7 |
+| As an admin, I want to be able to track the ads banned by the customers. | 8 |
 | As an admin, I want to block ads reported as inappropriate when banned by customers.  | 5 |
 | As a seller, I want to be able to add "Promo Code" to give discounts on selected products.  | 3 |
 | As customer, I want to be able to apply a "Promo Code" to get a discount on my purchase. | 3 |
 | As an admin, I want to be able to remove users, because the user requested to close/delete their account. | 3 |
-| As a seller, I want to be able to post ads about products available on the e-commerce. | 11 |
-| As a Customer, I want to determine the quantity of the product that I will purchase, because I want all of them to be shipped in one order.  | 7 |
+| As a seller, I want to be able to post ads about products available on the e-commerce. | 13 |
+| As a Customer, I want to determine the quantity of the product that I will purchase, because I want all of them to be shipped in one order.  | 8 |
+| As a seller, I want the cost of the product before and after the shipping fees to be showed, because I want to show the customer exactly the details of the purchase. | 8 |
+| As an admin, I want to access the Wishlist of each user, because I want to show related products to each customer's interests. | 21 |
+
+
 
