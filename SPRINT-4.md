@@ -56,4 +56,26 @@ Goal: Creating PowerPoint presentation
 - Requirement of additional features for the website
 - Adding slides: Wishlist, lessons learned and conclusion
 
+_______________________________________________________________________________________________
+
+### Sprint 4, meeting 8
+
+Date and time: Friday, April 12th, 2022, 2:00PM
+
+Present: Nelly Bozorgzad, Beshoi Emad Adly Khair, Maxx Freund, Craig Kogan, Karyenne Vuong, Ayman Chaoui (online), Amir Cherif
+
+Goal: Finalizing PowerPoint presentation and practicing
+
+- Craig and Karyenne presented finalized slides
+- Spent 30 minutes going over presentation
+- Modified what some people will talk about. Decided on:
+Slide 2: intro - Karyenne
+Slide 3: architecture diagram - Maxx
+Slide 4: tools - Beshoi for automated tests, Ayman for how the website is hosted
+Slide 5: Wishlist/demo? - Amir
+Slide 6: lessons learned - Craig
+Slide 7: summary/conclusion - Nelly
+- Maxx suggested changing PowerPoint background
+- Adding marble picture to PowerPoint 
+
 
