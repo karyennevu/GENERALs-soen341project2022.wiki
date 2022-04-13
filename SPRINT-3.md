@@ -95,7 +95,5 @@ ________________________________________________________________________________
 | As a seller, I want to add and manage my items for sale so that customers can see my products | 2 |
 | As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item  | 6 |
 | As a user, I want to see the price of the item once I select it | 12 |
-| 
-As a customer, I want to able to browse Items so that I can look for items that interest me |  |
-| As an Admin, I want to manage users' and sellers' profile so that I can monitor all accounts and products ||
-|  | |
+| As a customer, I want to able to browse Items so that I can look for items that interest me |  |
+| As an Admin, I want to manage users' and sellers' profile so that I can monitor all accounts and products |  |
