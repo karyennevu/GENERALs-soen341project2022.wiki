@@ -88,25 +88,25 @@ Goal: Deciding member tasks for sprint 3
 _____________________________________________________________________________________________
 
 
-| User stories | Story points | 
-| --------------- | --------------- | 
-| As a seller, I want to be able to edit past posted ads. | 5 |
-| As a customer, I want to be able to ban a displayed ad. | 2 |
-| As a seller, I want to be able to change the address from which I ship out my customers' packages, because I moved to a new warehouse. | 1 |
-| As an admin, I want to be able to change my password every now and then, because I want to make sure that the website security will not be compromised. | 5 |
-| As a seller, I want to be able to find my customer's email address, because I want to be able to contact them to discuss something about their order. | 1 |
-| As a Customer, I want to remove individual products from my cart directly, because I don't want to cancel the whole order just to remove one item from my cart. | 5 |
-| As a Seller, I want the customer to be able to add coupons on some of my products, because I want to encourage them to buy specific products. | 3 |
-| As an admin, I want an automatic email to be sent to the customer and the seller after each purchase, because I want this email as a confirmation of the purchase success. | 2 |
-| As an admin, I want to be able to track the ads banned by the customers. | 8 |
-| As an admin, I want to block ads reported as inappropriate when banned by customers.  | 5 |
-| As a seller, I want to be able to add "Promo Code" to give discounts on selected products.  | 3 |
-| As customer, I want to be able to apply a "Promo Code" to get a discount on my purchase. | 3 |
-| As an admin, I want to be able to remove users, because the user requested to close/delete their account. | 3 |
-| As a seller, I want to be able to post ads about products available on the e-commerce. | 13 |
-| As a Customer, I want to determine the quantity of the product that I will purchase, because I want all of them to be shipped in one order.  | 8 |
-| As a seller, I want the cost of the product before and after the shipping fees to be showed, because I want to show the customer exactly the details of the purchase. | 8 |
-| As an admin, I want to access the Wishlist of each user, because I want to show related products to each customer's interests. | 21 |
+| # | User stories | Story points | 
+| ------ | --------------- | --------------- | 
+| 40 | As a seller, I want to be able to edit past posted ads. | 5 |
+| 43 | As a customer, I want to be able to ban a displayed ad. | 2 |
+| 30 | As a seller, I want to be able to change the address from which I ship out my customers' packages, because I moved to a new warehouse. | 1 |
+| 28 | As an admin, I want to be able to change my password every now and then, because I want to make sure that the website security will not be compromised. | 5 |
+| 27 | As a seller, I want to be able to find my customer's email address, because I want to be able to contact them to discuss something about their order. | 1 |
+| 32 | As a Customer, I want to remove individual products from my cart directly, because I don't want to cancel the whole order just to remove one item from my cart. | 5 |
+| 42 | As a Seller, I want the customer to be able to add coupons on some of my products, because I want to encourage them to buy specific products. | 3 |
+| 47 | As an admin, I want an automatic email to be sent to the customer and the seller after each purchase, because I want this email as a confirmation of the purchase success. | 2 |
+| 44 |  As an admin, I want to be able to track the ads banned by the customers. | 8 |
+| 46 | As an admin, I want to block ads reported as inappropriate when banned by customers.  | 5 |
+| 34 | As a seller, I want to be able to add "Promo Code" to give discounts on selected products.  | 3 |
+| 33 | As customer, I want to be able to apply a "Promo Code" to get a discount on my purchase. | 3 |
+| 29 | As an admin, I want to be able to remove users, because the user requested to close/delete their account. | 3 |
+| 39 | As a seller, I want to be able to post ads about products available on the e-commerce. | 13 |
+| 31 | As a Customer, I want to determine the quantity of the product that I will purchase, because I want all of them to be shipped in one order.  | 8 |
+| 38 | As a seller, I want the cost of the product before and after the shipping fees to be showed, because I want to show the customer exactly the details of the purchase. | 8 |
+| 45 | As an admin, I want to access the Wishlist of each user, because I want to show related products to each customer's interests. | 21 |
 
 Total points for Spring 3: 96
 
