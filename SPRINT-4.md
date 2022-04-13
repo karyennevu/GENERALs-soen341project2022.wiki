@@ -81,17 +81,17 @@ Slide 7: summary/conclusion - Nelly
 _____________________________________________________________________________________________
 
 
-| User stories | Story points | 
-| --------------- | --------------- | 
-| As an Admin, I want to see the status of an item modified by seller update in less than 5 seconds in my master product list. | 14 |
-| As a customer, I want to be notified about change of the status of an item selected in my cart at the transaction. | 6 |
-| As a seller, I want the status of an item selected in a customer’s cart to be updated at transaction when I remove or modify that item in my inventory.  | 3 |
-| As an Admin, I want to be able to update my profile so that I can adjust my account privileges. | 9 |
-| As a customer, I want to be able to update my profile so that I can adjust it to my consumption needs. | 12 |
-| As a seller, I want to be able to update my profile so that I can adjust it to my business. | 2 |
-| As a user, seller, and admin, I want the website to remember my username and password so I can access my account with ease. | 4 |
-| As a user, seller, and admin, I want to see if a product is out of stock. | 11 |
-|  As a user, I want to be able to zoom in on pictures, so I can see their quality better. | 17 |
+| # | User stories | Story points | 
+| ------ | --------------- | --------------- | 
+| 75 | As an Admin, I want to see the status of an item modified by seller update in less than 5 seconds in my master product list. | 14 |
+| 74 | As a customer, I want to be notified about change of the status of an item selected in my cart at the transaction. | 6 |
+| 73 | As a seller, I want the status of an item selected in a customer’s cart to be updated at transaction when I remove or modify that item in my inventory.  | 3 |
+| 72 | As an Admin, I want to be able to update my profile so that I can adjust my account privileges. | 9 |
+| 71 | As a customer, I want to be able to update my profile so that I can adjust it to my consumption needs. | 12 |
+| 70 | As a seller, I want to be able to update my profile so that I can adjust it to my business. | 2 |
+| 60 | As a user, seller, and admin, I want the website to remember my username and password so I can access my account with ease. | 4 |
+| 59 | As a user, seller, and admin, I want to see if a product is out of stock. | 11 |
+| 58 | As a user, I want to be able to zoom in on pictures, so I can see their quality better. | 17 |
 
 Total points for Sprint 4: 78
 
