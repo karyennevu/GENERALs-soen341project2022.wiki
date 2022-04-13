@@ -71,3 +71,5 @@ Craig, Maxx, Karyenne, Beshoi will each do 1 user backstory.
 Nelly will do minutes.
 
 Karyenne will do the cover page.
+
+| Researchers' User type will be for those who will be responsible about analyzing the statistics for the purchasing which helps sellers to figure the preferred products. | 5 |
