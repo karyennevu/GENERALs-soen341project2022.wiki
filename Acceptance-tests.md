@@ -338,3 +338,67 @@ When I click on the ad, I'll be directed to the product page.
 When I click on the ad, noting happen or get directed to the wrong product.
 
 -------------------------------------------------------------------------------
+As an Admin, I want to see the status of an item modified by seller update in less than 5 seconds in my master product list. #75
+Acceptance test:
+
+==> Using seller account:
+
+log in to the content management system
+select change a product status
+set to "out of stock" using seller
+save changes
+==> Using Admin account:
+
+log in to the content management system
+"out of stock" appears on the product picture 5 seconds after change is made
+-------------------------------------------------------------------------------
+As a customer, I want to be notified about change of the status of an item selected in my cart at the transaction. #74
+Acceptance test:
+
+==> Using customer account:
+
+select item a specific item
+==> Using seller account:
+
+select change a product status
+set to "out of stock" using seller
+save changes
+==> Using customer account:
+
+"out of stock" appears on the product picture and the item should be inactive.
+-------------------------------------------------------------------------------
+As a seller, I want the status of an item selected in a customer’s cart to be updated at transaction when I remove or modify that item in my inventory. #73
+Acceptance test:
+
+log in to the content management system
+select change a product status
+set to out of stock
+save changes
+status of the product if "out of stock" appears on the product picture.
+-------------------------------------------------------------------------------
+As an Admin, I want to be able to update my profile so that I can adjust my account privileges. #72
+Acceptance Test:
+• log in to the profile management system
+• view existing profile page
+• edit / update page
+• save changes
+• view modified profile page
+-------------------------------------------------------------------------------
+As a customer, I want to be able to update my profile so that I can adjust it to my consumption needs. #71
+Acceptance Test:
+
+• log in to the profile management system
+• view existing profile page
+• edit / update page
+• save changes
+• view modified profile page
+-------------------------------------------------------------------------------
+As a seller, I want to be able to update my profile so that I can adjust it to my business. #70
+Acceptance Test:
+
+log in to the profile management system
+view existing profile page
+edit / update page
+save changes
+view modified profile page
+-------------------------------------------------------------------------------
