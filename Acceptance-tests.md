@@ -339,7 +339,7 @@ When I click on the ad, noting happen or get directed to the wrong product.
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "User seller account" #75
+Acceptance Tests for "User seller account" [#75](https://github.com/karyennevu/GENERALs-soen341project2022/issues/75)
 
 Scenario: 
 
@@ -356,7 +356,7 @@ log in to the content management system "out of stock" appears on the product pi
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Using customer account" #74
+Acceptance Tests for "Using customer account" [#74](https://github.com/karyennevu/GENERALs-soen341project2022/issues/74)
 
 Scenario: 
 
@@ -372,7 +372,7 @@ save changes
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Status of item" #73
+Acceptance Tests for "Status of item" [#73](https://github.com/karyennevu/GENERALs-soen341project2022/issues/73)
 
 Scenario:
 
@@ -387,7 +387,7 @@ status of the product if "out of stock" appears on the product picture.
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Updating a profile" #72
+Acceptance Tests for "Updating a profile" [#72](https://github.com/karyennevu/GENERALs-soen341project2022/issues/72)
 
 Scenario: 
 
@@ -402,7 +402,7 @@ view modified profile page
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Updating a profile" #71
+Acceptance Tests for "Updating a profile" [#71](https://github.com/karyennevu/GENERALs-soen341project2022/issues/71)
 
 Scenario: 
 
@@ -417,7 +417,7 @@ view modified profile page
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Updating seller profile" #70
+Acceptance Tests for "Updating seller profile" [#70](https://github.com/karyennevu/GENERALs-soen341project2022/issues/70)
 
 Scenario:
 
