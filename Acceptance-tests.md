@@ -339,7 +339,7 @@ When I click on the ad, noting happen or get directed to the wrong product.
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "User seller account" [#75]
+Acceptance Tests for "User seller account" #75
 
 Scenario: 
 
@@ -356,7 +356,7 @@ log in to the content management system "out of stock" appears on the product pi
 
 -------------------------------------------------------------------------------
 
-Acceptance Tests for "Using customer account" [#74]
+Acceptance Tests for "Using customer account" #74
 
 Scenario: 
 
@@ -369,6 +369,51 @@ save changes
 
 -Using customer account:
 "out of stock" appears on the product picture and the item should be inactive.
+
+-------------------------------------------------------------------------------
+
+Acceptance Tests for "Status of item" #73
+
+Scenario:
+
+"As a seller, I want the status of an item selected in a customer’s cart to be updated at transaction when I remove or modify that item in my inventory."
+
+Acceptance test:
+log in to the content management system
+select change a product status
+set to out of stock
+save changes
+status of the product if "out of stock" appears on the product picture.
+
+-------------------------------------------------------------------------------
+
+Acceptance Tests for "Updating a profile" #72
+
+Scenario: 
+
+"As an Admin, I want to be able to update my profile so that I can adjust my account privileges. "
+
+Acceptance Test:
+log in to the profile management system
+view existing profile page
+edit / update page
+save changes
+view modified profile page
+
+-------------------------------------------------------------------------------
+
+Acceptance Tests for "Updating a profile" #71
+
+Scenario: 
+
+"As a customer, I want to be able to update my profile so that I can adjust it to my consumption needs."
+
+Acceptance Test:
+log in to the profile management system
+view existing profile page
+edit / update page
+save changes
+view modified profile page
 
 -------------------------------------------------------------------------------
 
