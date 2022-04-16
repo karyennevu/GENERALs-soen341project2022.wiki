@@ -338,3 +338,38 @@ When I click on the ad, I'll be directed to the product page.
 When I click on the ad, noting happen or get directed to the wrong product.
 
 -------------------------------------------------------------------------------
+
+Acceptance Tests for "User seller account" [#75]
+
+Scenario: 
+
+"As an Admin, I want to see the status of an item modified by seller update in less than 5 seconds in my master product list."
+
+- Using seller account:
+log in to the content management system
+select change a product status
+set to "out of stock" using seller
+save changes
+
+- Using Admin account:
+log in to the content management system "out of stock" appears on the product picture 5 seconds after change is made
+
+-------------------------------------------------------------------------------
+
+Acceptance Tests for "Using customer account" [#74]
+
+Scenario: 
+
+"As a customer, I want to be notified about change of the status of an item selected in my cart at the transaction."
+
+-Using seller account:
+select change a product status
+set to "out of stock" using seller
+save changes
+
+-Using customer account:
+"out of stock" appears on the product picture and the item should be inactive.
+
+-------------------------------------------------------------------------------
+
+
