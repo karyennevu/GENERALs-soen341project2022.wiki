@@ -341,29 +341,31 @@ When I click on the ad, noting happen or get directed to the wrong product.
 As an Admin, I want to see the status of an item modified by seller update in less than 5 seconds in my master product list. #75
 Acceptance test:
 
-==> Using seller account:
+Using seller account:
 
 log in to the content management system
 select change a product status
 set to "out of stock" using seller
 save changes
-==> Using Admin account:
 
-log in to the content management system
-"out of stock" appears on the product picture 5 seconds after change is made
+Using Admin account:
+
+log in to the content management system "out of stock" appears on the product picture 5 seconds after change is made
 -------------------------------------------------------------------------------
 As a customer, I want to be notified about change of the status of an item selected in my cart at the transaction. #74
 Acceptance test:
 
-==> Using customer account:
+Using customer account:
 
 select item a specific item
-==> Using seller account:
+
+Using seller account:
 
 select change a product status
 set to "out of stock" using seller
 save changes
-==> Using customer account:
+
+Using customer account:
 
 "out of stock" appears on the product picture and the item should be inactive.
 -------------------------------------------------------------------------------
