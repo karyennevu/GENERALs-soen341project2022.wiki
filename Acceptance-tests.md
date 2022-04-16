@@ -378,20 +378,20 @@ status of the product if "out of stock" appears on the product picture.
 -------------------------------------------------------------------------------
 As an Admin, I want to be able to update my profile so that I can adjust my account privileges. #72
 Acceptance Test:
-• log in to the profile management system
-• view existing profile page
-• edit / update page
-• save changes
-• view modified profile page
+log in to the profile management system
+view existing profile page
+edit / update page
+save changes
+view modified profile page
 -------------------------------------------------------------------------------
 As a customer, I want to be able to update my profile so that I can adjust it to my consumption needs. #71
 Acceptance Test:
 
-• log in to the profile management system
-• view existing profile page
-• edit / update page
-• save changes
-• view modified profile page
+log in to the profile management system
+view existing profile page
+edit / update page
+save changes
+view modified profile page
 -------------------------------------------------------------------------------
 As a seller, I want to be able to update my profile so that I can adjust it to my business. #70
 Acceptance Test:
