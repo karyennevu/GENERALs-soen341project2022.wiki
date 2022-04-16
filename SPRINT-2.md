@@ -141,4 +141,4 @@ ________________________________________________________________________________
 | 7 | As a customer, I want to be able to change my username, email and password, because I'm concerned about my previous information being compromised. | 2 |
 | 12 | As a customer, I want to have a Wish list that have all my favorite items, because I want it to be easy to locate them later when it is the appropriate time to buy them. | 13 |
 
-Total story points for Sprint 2: 26
+Total story points for Sprint 2: 31
