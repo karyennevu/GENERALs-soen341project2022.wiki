@@ -417,4 +417,16 @@ view modified profile page
 
 -------------------------------------------------------------------------------
 
+Acceptance Tests for "Updating seller profile" #70
+
+Scenario:
+
+"As a seller, I want to be able to update my profile so that I can adjust it to my business."
+
+Acceptance Test:
+log in to the profile management system
+view existing profile page
+edit / update page
+save changes
+view modified profile page
 
