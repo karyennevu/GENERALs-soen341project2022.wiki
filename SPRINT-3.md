@@ -95,7 +95,6 @@ ________________________________________________________________________________
 | 28 | As an admin, I want to be able to change my password every now and then, because I want to make sure that the website security will not be compromised. | 5 |
 | 27 | As a seller, I want to be able to find my customer's email address, because I want to be able to contact them to discuss something about their order. | 1 |
 | 32 | As a Customer, I want to remove individual products from my cart directly, because I don't want to cancel the whole order just to remove one item from my cart. | 5 |
-| 42 | As a Seller, I want the customer to be able to add coupons on some of my products, because I want to encourage them to buy specific products. | 3 |
 | 47 | As an admin, I want an automatic email to be sent to the customer and the seller after each purchase, because I want this email as a confirmation of the purchase success. | 2 |
 | 44 |  As an admin, I want to be able to track the ads banned by the customers. | 8 |
 | 46 | As an admin, I want to block ads reported as inappropriate when banned by customers.  | 5 |
