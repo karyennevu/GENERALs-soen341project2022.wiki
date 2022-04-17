@@ -7,9 +7,8 @@
      Nelly Bozorgzad
      Ayman Chaoui
      Amir Cherif 
-     Beshoi Emad  
-     Maxx Freund
-     Adly Khair      
+     Beshoi Emad Adly Khair 
+     Maxx Freund     
      Craig Kogan       
      Karyenne Vuong
 
