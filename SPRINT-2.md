@@ -137,6 +137,7 @@ ________________________________________________________________________________
 | 5 | As a customer, I want to be able to change my home address, because I recently moved to a new house. | 3 |
 | 6 | As a customer, I want to be able to find groupings of items easily, because I don't want to search the entire catalogue of items on the website for one thing. | 8 |
 | 9 | As a customer, I want to be able to find a specific item quickly through a search bar, because I don't want to have to search for it through aisles | 5 |
+| 11 | As a customer, I want to be able to find items that fit my budget. | |
 | 7 | As a customer, I want to be able to change my username, email and password, because I'm concerned about my previous information being compromised. | 2 |
 | 12 | As a customer, I want to have a Wish list that have all my favorite items, because I want it to be easy to locate them later when it is the appropriate time to buy them. | 13 |
 
