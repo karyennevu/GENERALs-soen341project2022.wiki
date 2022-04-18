@@ -104,7 +104,7 @@ ________________________________________________________________________________
 | 39 | As a seller, I want to be able to post ads about products available on the e-commerce. | 13 |
 | 31 | As a Customer, I want to determine the quantity of the product that I will purchase, because I want all of them to be shipped in one order.  | 8 |
 | 38 | As a seller, I want the cost of the product before and after the shipping fees to be showed, because I want to show the customer exactly the details of the purchase. | 8 |
-| 41 | As a customer, I want to be directed to the product page when I click on the ad. | |
+| 41 | As a customer, I want to be directed to the product page when I click on the ad. | 3 |
 | 45 | As an admin, I want to access the Wishlist of each user, because I want to show related products to each customer's interests. | 21 |
 
 Total points for Spring 3: 96
